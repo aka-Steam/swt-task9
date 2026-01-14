@@ -23,7 +23,7 @@ app.get('/test/', async (req, res) => {
   // TODO: Заранее установить в систему chromium
   const browser = await puppeteer.launch({
     headless: 'new',
-    executablePath: '/usr/bin/chromium-browser', // Путь до chromium в системе
+    // executablePath: '/usr/bin/chromium-browser', // Путь до chromium в системе
     args: ['--no-sandbox', '--disable-setuid-sandbox'] // Эта строка добавлена для моего VPS на Ubuntu 24.04
   })
 
